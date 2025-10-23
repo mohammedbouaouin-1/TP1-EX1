@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interactif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <form id="quizForm">
+    <h1>Test</h1><br><br><br>
+    <div class="question">
+        <h3>1- Sélectionner des villes françaises</h3>
+        <input type="checkbox" id="nice"> Nice <br>
+        <input type="checkbox" id="toulouse"> Toulouse <br>
+        <input type="checkbox" id="rabat"> Rabat <br>
+        <input type="checkbox" id="paris"> Paris <br>
+    </div>
+
+    <div class="question">
+        <h3>2- Sélectionner des villes anglaises</h3>
+        <input type="checkbox" id="london"> London <br>
+        <input type="checkbox" id="manchester"> Manchester <br>
+        <input type="checkbox" id="liverpool"> Liverpool <br>
+        <input type="checkbox" id="istanbul"> Istanbul <br>
+    </div>
+
+    <div class="question">
+        <h3>3- Sélectionner des villes marocaines</h3>
+        <input type="checkbox" id="marrakech"> Marrakech <br>
+        <input type="checkbox" id="toulon"> Toulon <br>
+        <input type="checkbox" id="kenitra"> Kenitra <br>
+        <input type="checkbox" id="fes"> Fès <br>
+    </div>
+
+    <div class="question">
+        <h3>4- Sélectionner la capitale du Portugal</h3>
+        <input type="radio" name="capitale_portugal" value="Porto"> Porto <br>
+        <input type="radio" name="capitale_portugal" value="Lisbonne"> Lisbonne <br>
+        <input type="radio" name="capitale_portugal" value="Faro"> Faro <br>
+        <input type="radio" name="capitale_portugal" value="Coimbra"> Coimbra <br>
+    </div>
+
+    <div class="question">
+        <h3>5- Sélectionner la capitale d'Espagne</h3>
+        <input type="radio" name="capitale" value="Barcelona"> Barcelona <br>
+        <input type="radio" name="capitale" value="Madrid"> Madrid <br>
+        <input type="radio" name="capitale" value="Sevilla"> Sevilla <br>
+        <input type="radio" name="capitale" value="Meknes"> Meknès <br>
+    </div>
+
+    <div class="buttons">
+        <button type="reset" class="btn-reset">Reset</button>
+        <button type="button" class="btn-correction" onclick="afficherCorrection()">Afficher Correction</button>
+        <button type="button" class="btn-resultat" onclick="afficherResultat()">Afficher Résultat</button>
+    </div>
+   </form>
+
+   <script src="script.js"></script>
+</body>
+</html>
